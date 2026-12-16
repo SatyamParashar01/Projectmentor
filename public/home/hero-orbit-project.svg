@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#153f36"/>
+      <stop offset="1" stop-color="#091f25"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#baf5dd"/>
+      <stop offset="1" stop-color="#47caa0"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="420" rx="28" fill="url(#bg)"/>
+  <circle cx="520" cy="82" r="115" fill="#35d9a1" opacity=".12"/>
+  <text x="42" y="58" fill="#b9f4dc" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="2">K12 PROJECT LAB</text>
+  <rect x="106" y="92" width="428" height="232" rx="18" fill="#d9f4e9"/>
+  <rect x="122" y="108" width="396" height="196" rx="10" fill="#f7fffb"/>
+  <rect x="122" y="108" width="396" height="26" rx="10" fill="#e1f3eb"/>
+  <circle cx="140" cy="121" r="4" fill="#37c997"/>
+  <circle cx="155" cy="121" r="4" fill="#a2cdbc"/>
+  <circle cx="170" cy="121" r="4" fill="#a2cdbc"/>
+  <rect x="146" y="157" width="158" height="118" rx="8" fill="url(#screen)"/>
+  <path d="M170 245 207 204l26 24 30-42 24 89H170Z" fill="#247a66" opacity=".8"/>
+  <circle cx="272" cy="179" r="9" fill="#f3fffb"/>
+  <rect x="328" y="160" width="150" height="12" rx="6" fill="#b7d8ca"/>
+  <rect x="328" y="184" width="126" height="9" rx="4.5" fill="#d5e9df"/>
+  <rect x="328" y="206" width="142" height="9" rx="4.5" fill="#d5e9df"/>
+  <rect x="328" y="238" width="66" height="28" rx="14" fill="#0b7658"/>
+  <path d="M66 331h508l-39 35H105l-39-35Z" fill="#b5e5d1"/>
+  <path d="M256 344h128" stroke="#77bca0" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="510" cy="354" r="22" fill="#36d6a0"/>
+  <path d="m501 354 6 6 12-14" fill="none" stroke="#063b2b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

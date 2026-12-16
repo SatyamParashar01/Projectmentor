@@ -586,6 +586,18 @@ function App() {
         ) : (
           <div className="k12home mentor-mentee-page" ref={homeRef} onClick={onHomeClick}>
             <div dangerouslySetInnerHTML={{ __html: HERO_HTML }} />
+            <div className="kx-orbit-project-data" hidden aria-hidden="true">
+              {projects.slice(0, 3).map((project) => (
+                <div
+                  key={project.id}
+                  data-orbit-project
+                  data-image={project.image}
+                  data-title={project.title}
+                  data-category={project.category}
+                  data-level={text(firstValue(project.raw, ["level", "difficulty", "difficultyLevel", "experienceLevel"]))}
+                />
+              ))}
+            </div>
             {!loading && !error && projects.length > 0 && (
               <div className="hm-stats" aria-label="Program at a glance">
                 <div><b>{projects.length}</b><span>Open {projects.length === 1 ? "project" : "projects"}</span></div>
